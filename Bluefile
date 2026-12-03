@@ -7,4 +7,4 @@ coverage("gen/test-beside.b")
 generate("hannou-hooks", "bidamas/hannou/gen/hooks.yaml", "gen/hannou.b", ["bidamas"])
 generate("hannou-hooks-json", "bidamas/hannou/gen/hooks.json", "gen/hannou-json.b", ["bidamas"])
 
-check("heni-mutations", "gen/heni-gate.b", %w[bidamas heni])
+check("heni-mutations", "gen/heni-gate.b", %w[bidamas heni], {stage: :ci})
